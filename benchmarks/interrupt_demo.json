@@ -1,0 +1,16 @@
+{
+  "trials": 8,
+  "kill_after_s": 20.0,
+  "manual": {
+    "elapsed_s": 20.0,
+    "results_after_kill": 0
+  },
+  "sweepkit": {
+    "elapsed_s": 20.0,
+    "records_after_kill": 3,
+    "resume_elapsed_s": 27.6,
+    "records_total": 8
+  },
+  "work_repeated_by_manual": 8,
+  "work_repeated_by_sweepkit": 5
+}

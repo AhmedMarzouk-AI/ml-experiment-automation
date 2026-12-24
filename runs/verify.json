@@ -1,0 +1,169 @@
+{
+  "n_configs": 10,
+  "n_reruns": 2,
+  "tolerance": 0.1,
+  "within_tolerance": 10,
+  "elapsed_s": 16.7,
+  "rows": [
+    {
+      "run_id": "run-b43844eff8aa",
+      "config": {
+        "clf__C": 7.5265322122,
+        "clf__class_weight": "balanced",
+        "clf__kind": "logistic",
+        "features__kind": "union",
+        "features__min_df": 1,
+        "features__ngram_max": 1,
+        "features__sublinear": false
+      },
+      "original": 0.6146,
+      "rerun_mean": 0.6146,
+      "rerun_sd": 0.0,
+      "delta": 0.0
+    },
+    {
+      "run_id": "run-646ef1d631f8",
+      "config": {
+        "clf__C": 5.27933107719,
+        "clf__class_weight": "balanced",
+        "clf__kind": "logistic",
+        "features__kind": "union",
+        "features__min_df": 2,
+        "features__ngram_max": 2,
+        "features__sublinear": false
+      },
+      "original": 0.6127,
+      "rerun_mean": 0.6127,
+      "rerun_sd": 0.0,
+      "delta": 0.0
+    },
+    {
+      "run_id": "run-232c137c1fd9",
+      "config": {
+        "clf__C": 0.205281919701,
+        "clf__class_weight": "balanced",
+        "clf__kind": "linearsvc",
+        "features__kind": "char",
+        "features__min_df": 3,
+        "features__ngram_max": 1,
+        "features__sublinear": true
+      },
+      "original": 0.60992,
+      "rerun_mean": 0.60992,
+      "rerun_sd": 0.0,
+      "delta": 0.0
+    },
+    {
+      "run_id": "run-de10dc52dce6",
+      "config": {
+        "clf__C": 12.3647640045,
+        "clf__class_weight": "none",
+        "clf__kind": "logistic",
+        "features__kind": "char",
+        "features__min_df": 5,
+        "features__ngram_max": 3,
+        "features__sublinear": true
+      },
+      "original": 0.60624,
+      "rerun_mean": 0.60624,
+      "rerun_sd": 0.0,
+      "delta": 0.0
+    },
+    {
+      "run_id": "run-22fdfa976458",
+      "config": {
+        "clf__C": 0.266508676948,
+        "clf__class_weight": "balanced",
+        "clf__kind": "logistic",
+        "features__kind": "char",
+        "features__min_df": 1,
+        "features__ngram_max": 3,
+        "features__sublinear": false
+      },
+      "original": 0.60589,
+      "rerun_mean": 0.60589,
+      "rerun_sd": 0.0,
+      "delta": 0.0
+    },
+    {
+      "run_id": "run-03973a7ea4e1",
+      "config": {
+        "clf__C": 0.110992910652,
+        "clf__class_weight": "balanced",
+        "clf__kind": "linearsvc",
+        "features__kind": "char",
+        "features__min_df": 2,
+        "features__ngram_max": 3,
+        "features__sublinear": false
+      },
+      "original": 0.60226,
+      "rerun_mean": 0.60226,
+      "rerun_sd": 0.0,
+      "delta": 0.0
+    },
+    {
+      "run_id": "run-cb592961f5e8",
+      "config": {
+        "clf__C": 10.9379411783,
+        "clf__class_weight": "none",
+        "clf__kind": "logistic",
+        "features__kind": "char",
+        "features__min_df": 2,
+        "features__ngram_max": 2,
+        "features__sublinear": true
+      },
+      "original": 0.60163,
+      "rerun_mean": 0.60163,
+      "rerun_sd": 0.0,
+      "delta": 0.0
+    },
+    {
+      "run_id": "run-c633af5bbdfc",
+      "config": {
+        "clf__C": 1.10278679437,
+        "clf__class_weight": "balanced",
+        "clf__kind": "logistic",
+        "features__kind": "word",
+        "features__min_df": 1,
+        "features__ngram_max": 1,
+        "features__sublinear": false
+      },
+      "original": 0.60125,
+      "rerun_mean": 0.60125,
+      "rerun_sd": 0.0,
+      "delta": 0.0
+    },
+    {
+      "run_id": "run-d749291a882d",
+      "config": {
+        "clf__C": 1.96622749754,
+        "clf__class_weight": "balanced",
+        "clf__kind": "linearsvc",
+        "features__kind": "char",
+        "features__min_df": 3,
+        "features__ngram_max": 1,
+        "features__sublinear": true
+      },
+      "original": 0.59848,
+      "rerun_mean": 0.59848,
+      "rerun_sd": 0.0,
+      "delta": 0.0
+    },
+    {
+      "run_id": "run-a8c9ce77686a",
+      "config": {
+        "clf__C": 0.91383811056,
+        "clf__class_weight": "none",
+        "clf__kind": "linearsvc",
+        "features__kind": "char",
+        "features__min_df": 5,
+        "features__ngram_max": 3,
+        "features__sublinear": true
+      },
+      "original": 0.59508,
+      "rerun_mean": 0.59508,
+      "rerun_sd": 0.0,
+      "delta": 0.0
+    }
+  ]
+}

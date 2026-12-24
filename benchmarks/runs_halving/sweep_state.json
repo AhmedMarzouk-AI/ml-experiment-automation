@@ -1,0 +1,13 @@
+{
+  "sweep_id": "sweep-20261224-113238-4a17",
+  "spec_path": "/workspace/ml-experiment-automation/specs/arsas-sentiment.yaml",
+  "strategy": "halving",
+  "trials": 9,
+  "seed": 3,
+  "created_at": "2026-12-24T09:32:38+00:00",
+  "updated_at": "2026-12-24T09:33:03+00:00",
+  "status": "finished",
+  "planned": 9,
+  "completed": 13,
+  "note": ""
+}

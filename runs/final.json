@@ -1,0 +1,26 @@
+{
+  "run_id": "run-b43844eff8aa",
+  "config": {
+    "clf__C": 7.5265322122,
+    "clf__class_weight": "balanced",
+    "clf__kind": "logistic",
+    "features__kind": "union",
+    "features__min_df": 1,
+    "features__ngram_max": 1,
+    "features__sublinear": false
+  },
+  "validation": {
+    "accuracy": 0.73802,
+    "fit_seconds": 8.526,
+    "macro_f1": 0.6146,
+    "n_train": 13927
+  },
+  "test": {
+    "macro_f1": 0.62075,
+    "accuracy": 0.74003,
+    "fit_seconds": 10.177,
+    "n_train": 16912,
+    "n_test": 2985
+  },
+  "evaluated_at": "2026-12-24T11:30:45"
+}

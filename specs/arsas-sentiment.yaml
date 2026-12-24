@@ -1,0 +1,32 @@
+# Search space for the ArSAS Arabic sentiment workload.
+# Continuous parameters are sampled by the random and halving strategies; give a
+# "grid" list here if you also want them enumerated by the grid strategy.
+parameters:
+  features__kind:
+    type: choice
+    values: [word, char, union]
+  features__ngram_max:
+    type: int
+    low: 1
+    high: 3
+  features__min_df:
+    type: choice
+    values: [1, 2, 3, 5]
+  features__sublinear:
+    type: choice
+    values: [true, false]
+  clf__kind:
+    type: choice
+    values: [linearsvc, logistic]
+  clf__C:
+    type: float
+    low: 0.03
+    high: 30.0
+    log: true
+  clf__class_weight:
+    type: choice
+    values: [balanced, none]
+
+grid:
+  clf__C: [0.1, 1.0, 10.0]
+  features__ngram_max: [1, 2, 3]

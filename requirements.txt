@@ -1,0 +1,8 @@
+# pinned to the versions the reported numbers were produced with
+numpy==2.2.6
+pandas==2.3.3
+scipy==1.15.3
+scikit-learn==1.7.2
+PyYAML==5.4.1
+pyarrow==25.0.1
+pytest==9.2.0
